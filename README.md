@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/76PageReplacement` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppPageReplacement`](https://github.com/YuZhangWang/CppPageReplacement) |
-| 配套博客 | [页面置换算法](https://yuzhang.wang/project-cpp-page-replacement/) |
+| 配套博客 | [页面置换算法](https://yuzhang.wang/224-cpp-page-replacement/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int Travel(int Bc[], int BlockCount, int X)
 
 ## 相关文章
 
-- 博客文章：[页面置换算法](https://yuzhang.wang/project-cpp-page-replacement/)
+- 博客文章：[页面置换算法](https://yuzhang.wang/224-cpp-page-replacement/)
 - GitHub 仓库：[CppPageReplacement](https://github.com/YuZhangWang/CppPageReplacement)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
